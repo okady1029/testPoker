@@ -1,0 +1,81 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121831;
+  --panel-2: #0f1730cc;
+  --text: #e6eaf2;
+  --accent: #22c55e;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 10% -10%, #111936 0, transparent 60%),
+              radial-gradient(1200px 600px at 100% 10%, #0c142c 0, transparent 60%),
+              var(--bg);
+}
+
+.app { max-width: 920px; margin: 0 auto; padding: 24px; }
+.app__header { display: grid; gap: 12px; align-items: center; }
+.app__header h1 { margin: 0; font-size: 24px; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.controls button {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid #273255;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.controls select {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid #273255;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.controls button:hover { filter: brightness(1.05); }
+.controls button:active { transform: translateY(1px); }
+
+.stats { display: flex; gap: 16px; font-variant-numeric: tabular-nums; align-items: center; }
+.actions { margin-top: 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.actions input {
+  width: 100px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid #273255;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.actions button {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid #273255;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.actions button:disabled { opacity: .5; cursor: not-allowed; }
+
+.table { margin-top: 12px; display: grid; gap: 18px; }
+.player, .board {
+  background: var(--panel-2);
+  border: 1px solid #1f2a4a;
+  border-radius: 14px;
+  padding: 12px;
+}
+.label { opacity: .9; margin-bottom: 8px; }
+.hand, .community { display: flex; gap: 12px; align-items: center; }
+
+.card {
+  width: 110px;
+  height: 160px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,.35);
+  background: #0b0f1e;
+}
+
+.handName { margin-top: 6px; opacity: .9; min-height: 1.2em; }
+.app__footer { margin-top: 8px; opacity: .8; }
